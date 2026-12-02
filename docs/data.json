@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-30T17:43:30+00:00",
+  "generated_at": "2026-12-02T00:40:40+00:00",
   "users": [
     {
       "leetcode": "LikeRooock",
       "name": "LikeRooock",
       "avatar": "https://assets.leetcode.com/users/default_avatar.jpg",
-      "ranking": 1676764,
+      "ranking": 1677398,
       "total": 104,
-      "easy": 93,
-      "medium": 11,
+      "easy": 92,
+      "medium": 12,
       "hard": 0,
       "recent": [],
       "error": null
@@ -17,10 +17,10 @@
       "leetcode": "Rizuha",
       "name": "Rizuha",
       "avatar": "https://assets.leetcode.com/users/default_avatar.jpg",
-      "ranking": 3490940,
+      "ranking": 3492305,
       "total": 35,
-      "easy": 30,
-      "medium": 5,
+      "easy": 29,
+      "medium": 6,
       "hard": 0,
       "recent": [],
       "error": null
@@ -29,7 +29,7 @@
       "leetcode": "SjjThaler",
       "name": "Stefan",
       "avatar": "https://assets.leetcode.com/users/default_avatar.jpg",
-      "ranking": 4846965,
+      "ranking": 4849186,
       "total": 18,
       "easy": 18,
       "medium": 0,
